@@ -11,5 +11,5 @@ def mean_pool(logits: np.ndarray) -> list:
         Nested list of shape (batch_size, num_classes), rounded to 4 decimals.
     """
     means = np.mean(logits, axis=1)
-    return means
+    return np.round(means, 4)
 
