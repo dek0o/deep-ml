@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T13:50:22.484Z",
+  "generated_at": "2026-11-29T18:52:44.579Z",
   "items": {
     "problem:14": {
       "kind": "problem",
@@ -377,6 +377,19 @@
       "last_pushed_at": "2026-11-29T13:50:21.707Z",
       "language": "python",
       "lines": 32
+    },
+    "problem:1063": {
+      "kind": "problem",
+      "id": "1063",
+      "title": "Mean Pooling Over Sequence Embeddings for Classification",
+      "difficulty": "easy",
+      "category": "NLP",
+      "url": "https://www.deep-ml.com/problems/1063",
+      "path": "problems/1063-mean-pooling-over-sequence-embeddings-for-classification",
+      "first_solved_at": "2026-11-29T18:52:43.995Z",
+      "last_pushed_at": "2026-11-29T18:52:43.995Z",
+      "language": "python",
+      "lines": 16
     }
   }
 }
