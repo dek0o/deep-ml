@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-19T15:35:23.028Z",
+  "generated_at": "2026-11-29T09:07:31.939Z",
   "items": {
     "problem:14": {
       "kind": "problem",
@@ -351,6 +351,19 @@
       "last_pushed_at": "2026-11-19T15:35:22.145Z",
       "language": "python",
       "lines": 11
+    },
+    "problem:948": {
+      "kind": "problem",
+      "id": "948",
+      "title": "Find Most Frequent Token Pair for BPE",
+      "difficulty": "easy",
+      "category": "NLP",
+      "url": "https://www.deep-ml.com/problems/948",
+      "path": "problems/0948-find-most-frequent-token-pair-for-bpe",
+      "first_solved_at": "2026-11-29T09:07:31.050Z",
+      "last_pushed_at": "2026-11-29T09:07:31.050Z",
+      "language": "python",
+      "lines": 18
     }
   }
 }
