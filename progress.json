@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T16:16:30.338Z",
+  "generated_at": "2026-12-06T05:58:02.093Z",
   "items": {
     "problem:14": {
       "kind": "problem",
@@ -468,6 +468,19 @@
       "last_pushed_at": "2026-12-05T16:16:28.889Z",
       "language": "python",
       "lines": 56
+    },
+    "problem:908": {
+      "kind": "problem",
+      "id": "908",
+      "title": "Implement LayerNorm from Scratch",
+      "difficulty": "easy",
+      "category": "Pytorch",
+      "url": "https://www.deep-ml.com/problems/908",
+      "path": "problems/0908-implement-layernorm-from-scratch",
+      "first_solved_at": "2026-12-06T05:58:01.374Z",
+      "last_pushed_at": "2026-12-06T05:58:01.374Z",
+      "language": "python",
+      "lines": 8
     }
   }
 }
