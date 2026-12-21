@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T15:36:43.208Z",
+  "generated_at": "2026-12-21T16:30:00.100Z",
   "items": {
     "problem:14": {
       "kind": "problem",
@@ -650,6 +650,19 @@
       "last_pushed_at": "2026-12-21T15:36:42.507Z",
       "language": "python",
       "lines": 6
+    },
+    "problem:1229": {
+      "kind": "problem",
+      "id": "1229",
+      "title": "Binary Cross-Entropy from Logits",
+      "difficulty": "medium",
+      "category": "Pytorch",
+      "url": "https://www.deep-ml.com/problems/1229",
+      "path": "problems/1229-binary-cross-entropy-from-logits",
+      "first_solved_at": "2026-12-21T16:29:59.447Z",
+      "last_pushed_at": "2026-12-21T16:29:59.447Z",
+      "language": "python",
+      "lines": 14
     }
   }
 }
