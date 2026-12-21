@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T16:30:00.100Z",
+  "generated_at": "2026-12-21T19:34:49.681Z",
   "items": {
     "problem:14": {
       "kind": "problem",
@@ -478,9 +478,9 @@
       "url": "https://www.deep-ml.com/problems/908",
       "path": "problems/0908-implement-layernorm-from-scratch",
       "first_solved_at": "2026-12-06T05:58:01.374Z",
-      "last_pushed_at": "2026-12-06T05:58:01.374Z",
+      "last_pushed_at": "2026-12-21T19:34:48.681Z",
       "language": "python",
-      "lines": 8
+      "lines": 7
     },
     "problem:906": {
       "kind": "problem",
